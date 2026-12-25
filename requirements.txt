@@ -4,3 +4,8 @@ SQLAlchemy>=2.0.0
 psycopg2-binary>=2.9.9
 python-dotenv>=1.0.0
 pytest>=8.0.0
+
+# Optional: Interactive EDA notebook (notebooks/01_eda_exploration.ipynb)
+matplotlib>=3.8.0
+seaborn>=0.13.0
+ipykernel>=6.29.0

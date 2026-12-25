@@ -29,6 +29,7 @@ mandi-price-analytics/
 ├── data/
 │   ├── raw/                  # Raw Agmarknet / Kaggle CSVs (git-ignored)
 │   └── processed/            # Audit report JSON & clean Star Schema CSVs (CSVs git-ignored)
+├── notebooks/                # Interactive visual EDA notebooks (.ipynb)
 ├── python/                   # Data quality audit, cleaning/enrichment, and DB loader scripts
 ├── sql/                      # PostgreSQL Star Schema DDL, KPI views, and business queries
 ├── powerbi/                  # DAX measures reference, dashboard spec, and .pbix workbook
